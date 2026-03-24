@@ -19,6 +19,11 @@ The system uses four LDR sensors to detect light intensity from different direct
 
 The system continuously moves toward the brightest light source.
 
+## 🔧 Hardware Setup
+
+![Solar Tracking System](Solar_Tracker.png)
+![Circuit Diagram](Circuit_Diagram.png)
+
 ##  Code
 The Arduino code is available in the folder.
 
